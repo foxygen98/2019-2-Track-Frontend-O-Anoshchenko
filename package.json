@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "author": "Oxy",
   "dependencies": {
-    "@babel/core": "7.8.4",
+    "@babel/core": "7.29.6",
     "@emotion/core": "^10.0.14",
     "@emotion/styled": "^10.0.14",
     "@sentry/browser": "^5.15.5",
